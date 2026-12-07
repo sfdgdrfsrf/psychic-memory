@@ -1,0 +1,11 @@
+.gradle/
+build/
+cmake-build-*/
+out/
+*.so
+*.a
+*.o
+*.obj
+*.zip
+*.levipack
+.DS_Store
