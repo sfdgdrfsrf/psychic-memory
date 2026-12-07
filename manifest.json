@@ -1,0 +1,8 @@
+{
+  "type": "preload-native",
+  "name": "Psychic Memory",
+  "author": "sfdgdrfsrf",
+  "version": "0.1.0-dev",
+  "entry": "lib/arm64-v8a/libpsychic_memory.so",
+  "description": "Experimental Bedrock reimplementation of selected Polymer concepts for LeviLauncher Android"
+}
